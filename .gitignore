@@ -1,0 +1,6 @@
+*.zip
+*.pth
+PAD_UFES_20_extracted/
+demo_skin_dataset/
+__pycache__/
+.ipynb_checkpoints/
