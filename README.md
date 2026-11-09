@@ -1,5 +1,5 @@
 # AI-Based Skin Abnormality Screening & Clinical Triage System
-**Team Aurora** — Pre-Diagnostic Smartphone Dermatology Screening & Decision Support Engine
+Pre-Diagnostic Smartphone Dermatology Screening & Decision Support Engine
 
 An end-to-end **Multimodal Computer Vision + Clinical Triage** system built with **PyTorch (`ConvNeXt-Tiny`)**, **OpenCV**, and **Grad-CAM**. Designed specifically for everyday smartphone photos, the system evaluates image quality, classifies skin lesions across 6 clinical categories, calibrates confidence scores via Temperature Scaling, and determines **how urgently a user should consult a dermatologist**.
 
